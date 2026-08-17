@@ -1,0 +1,11 @@
+{
+  "video_games": {
+    "game": "A video game title. Use this table for a game's name, genre, or game identity.",
+    "game_publisher": "A publication record connecting a video game title to the company that publishes it.",
+    "game_platform": "A bridge record connecting a published video game to a gaming platform or hardware device where it was released.",
+    "platform": "A gaming platform: the console, hardware device, or system where a video game is released. Use this table for platform names.",
+    "publisher": "A company or organization that publishes a video game.",
+    "region_sales": "Sales amounts for a game platform in a geographic region or market.",
+    "genre": "The category or genre assigned to a video game."
+  }
+}

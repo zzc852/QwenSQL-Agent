@@ -1,0 +1,23 @@
+.env
+.DS_Store
+__pycache__/
+*.py[cod]
+outputs/
+*.sqlite
+*.zip
+
+# Datasets and databases are downloaded on the training machine; do not
+# redistribute BIRD / Mini-Dev assets or generated evaluation inputs.
+data/official-bird-mini-dev/
+data/bird/
+data/raw/
+
+# Training and runtime artifacts.
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoints/
+adapters/
+modelscope-cache/
+.cache/
